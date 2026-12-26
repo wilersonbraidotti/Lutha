@@ -1,0 +1,1647 @@
+object frmTelaPedidos: TfrmTelaPedidos
+  Left = 98
+  Top = 0
+  BorderStyle = bsDialog
+  Caption = 'Pedidos'
+  ClientHeight = 591
+  ClientWidth = 1164
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -15
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = False
+  Position = poMainFormCenter
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnKeyPress = FormKeyPress
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 18
+  object PanelItensPedidos: TPanel
+    Left = 0
+    Top = 0
+    Width = 1164
+    Height = 591
+    Align = alClient
+    Color = 15661809
+    ParentBackground = False
+    TabOrder = 0
+    object Label7: TLabel
+      Left = 762
+      Top = 8
+      Width = 58
+      Height = 20
+      Caption = 'Unidade'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label8: TLabel
+      Left = 52
+      Top = 115
+      Width = 102
+      Height = 20
+      Caption = 'Estoque Atual:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label9: TLabel
+      Left = 269
+      Top = 382
+      Width = 53
+      Height = 20
+      Caption = 'Usu'#225'rio'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label11: TLabel
+      Left = 15
+      Top = 382
+      Width = 78
+      Height = 20
+      Caption = 'Vlr.Unit'#225'rio'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label24: TLabel
+      Left = 15
+      Top = 436
+      Width = 32
+      Height = 20
+      Caption = 'OBS'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label23: TLabel
+      Left = 169
+      Top = 382
+      Width = 72
+      Height = 20
+      Caption = 'Valor Total'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label6: TLabel
+      Left = 4
+      Top = 8
+      Width = 33
+      Height = 20
+      Caption = 'Pe'#231'a'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label25: TLabel
+      Left = 247
+      Top = 8
+      Width = 70
+      Height = 20
+      Caption = 'Descri'#231#227'o'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label1: TLabel
+      Left = 910
+      Top = 12
+      Width = 43
+      Height = 34
+      Caption = 'OS:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clGreen
+      Font.Height = -27
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label4: TLabel
+      Left = 14
+      Top = 83
+      Width = 140
+      Height = 20
+      Caption = 'Quantidade Pedido:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clRed
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label5: TLabel
+      Left = 79
+      Top = 178
+      Width = 75
+      Height = 20
+      Caption = 'Saldo Real:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label10: TLabel
+      Left = 309
+      Top = 273
+      Width = 119
+      Height = 20
+      Caption = 'Estoque M'#237'nimo:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label12: TLabel
+      Left = 15
+      Top = 241
+      Width = 139
+      Height = 20
+      Caption = 'Deixar em Estoque:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clRed
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label13: TLabel
+      Left = 38
+      Top = 273
+      Width = 116
+      Height = 20
+      Caption = 'Qtde a Produzir:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label14: TLabel
+      Left = 316
+      Top = 83
+      Width = 112
+      Height = 20
+      Caption = 'Ult. Movimento:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label15: TLabel
+      Left = 313
+      Top = 115
+      Width = 115
+      Height = 20
+      Caption = 'Qtde Produzida:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label16: TLabel
+      Left = 303
+      Top = 147
+      Width = 125
+      Height = 20
+      Caption = 'Qtde Descartada:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label17: TLabel
+      Left = 317
+      Top = 178
+      Width = 111
+      Height = 20
+      Caption = 'Qtde Entregue:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label21: TLabel
+      Left = 300
+      Top = 209
+      Width = 128
+      Height = 19
+      Caption = 'Qtde a Entregar (E):'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -15
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label30: TLabel
+      Left = 300
+      Top = 241
+      Width = 128
+      Height = 19
+      Caption = 'Qtde a Entregar (P):'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -15
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label31: TLabel
+      Left = 530
+      Top = 60
+      Width = 163
+      Height = 18
+      Caption = 'Data Prevista de Entrega'
+      FocusControl = cxDBDateEdit1
+    end
+    object Label32: TLabel
+      Left = 746
+      Top = 60
+      Width = 107
+      Height = 18
+      Caption = 'Data da Entrega'
+      FocusControl = cxDBDateEdit2
+    end
+    object Label33: TLabel
+      Left = 35
+      Top = 147
+      Width = 119
+      Height = 20
+      Caption = 'Qtde a Entregar:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clRed
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label34: TLabel
+      Left = 42
+      Top = 209
+      Width = 112
+      Height = 20
+      Caption = 'Qtde Produ'#231#227'o:'
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label47: TLabel
+      Left = 247
+      Top = 82
+      Width = 30
+      Height = 18
+      Caption = '(1)'
+      Color = 8454016
+      FocusControl = cxDBSpinEdit3
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Courier New'
+      Font.Style = []
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label48: TLabel
+      Left = 247
+      Top = 210
+      Width = 50
+      Height = 18
+      Caption = '(1-2)'
+      Color = 8454016
+      FocusControl = cxDBSpinEdit3
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Courier New'
+      Font.Style = []
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label49: TLabel
+      Left = 247
+      Top = 242
+      Width = 30
+      Height = 18
+      Caption = '(+)'
+      Color = 8454016
+      FocusControl = cxDBSpinEdit3
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Courier New'
+      Font.Style = []
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label50: TLabel
+      Left = 247
+      Top = 274
+      Width = 30
+      Height = 18
+      Caption = '(=)'
+      FocusControl = cxDBSpinEdit3
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Courier New'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label51: TLabel
+      Left = 247
+      Top = 151
+      Width = 30
+      Height = 18
+      Caption = '(2)'
+      Color = 8454016
+      FocusControl = cxDBSpinEdit3
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Courier New'
+      Font.Style = []
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label35: TLabel
+      Left = 8
+      Top = 311
+      Width = 51
+      Height = 20
+      Caption = 'CQMP:'
+      FocusControl = cxDBButtonEdit1
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object Label46: TLabel
+      Left = 12
+      Top = 345
+      Width = 47
+      Height = 20
+      Caption = 'CQTT:'
+      FocusControl = cxDBButtonEdit2
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clBlack
+      Font.Height = -16
+      Font.Name = 'Product Sans'
+      Font.Style = []
+      ParentFont = False
+    end
+    object cxDBLookupComboBox5: TcxDBLookupComboBox
+      Left = 762
+      Top = 32
+      DataBinding.DataField = 'idunidades'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.CharCase = ecUpperCase
+      Properties.GridMode = True
+      Properties.ImmediatePost = True
+      Properties.KeyFieldNames = 'idunidades'
+      Properties.ListColumns = <
+        item
+          FieldName = 'descricao'
+        end>
+      Properties.ListSource = frmPedidos.DSUnidades
+      TabOrder = 2
+      Width = 98
+    end
+    object cxDBLookupComboBox6: TcxDBLookupComboBox
+      Left = 271
+      Top = 403
+      DataBinding.DataField = 'idusuarios'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.KeyFieldNames = 'idusuarios'
+      Properties.ListColumns = <
+        item
+          FieldName = 'apelido'
+        end>
+      Properties.ListSource = frmPedidos.DSUsuarios
+      TabOrder = 25
+      Width = 218
+    end
+    object cxDBTextEdit5: TcxDBTextEdit
+      Left = 160
+      Top = 112
+      DataBinding.DataField = 'estoqueatual'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 6
+      Width = 81
+    end
+    object cxDBCurrencyEdit4: TcxDBCurrencyEdit
+      Left = 15
+      Top = 403
+      DataBinding.DataField = 'valorunitario'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.DisplayFormat = 'R$ ,0.00;-R$ ,0.00'
+      TabOrder = 23
+      OnExit = cxDBCurrencyEdit4Exit
+      Width = 121
+    end
+    object cxDBCurrencyEdit5: TcxDBCurrencyEdit
+      Left = 142
+      Top = 403
+      DataBinding.DataField = 'valortotal'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.DisplayFormat = 'R$ ,0.00;-R$ ,0.00'
+      TabOrder = 24
+      Width = 121
+    end
+    object cxDBLookupComboBox1: TcxDBLookupComboBox
+      Tag = -1
+      Left = 4
+      Top = 32
+      DataBinding.DataField = 'idpecas'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.CharCase = ecUpperCase
+      Properties.GridMode = True
+      Properties.ImmediatePost = True
+      Properties.KeyFieldNames = 'idpecas'
+      Properties.ListColumns = <
+        item
+          FieldName = 'idpecas'
+        end>
+      Properties.ListSource = frmPedidos.DSPecas
+      TabOrder = 0
+      OnExit = cxDBLookupComboBox1Exit
+      Width = 237
+    end
+    object cxDBLookupComboBox9: TcxDBLookupComboBox
+      Tag = -1
+      Left = 247
+      Top = 32
+      DataBinding.DataField = 'idpecas'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.CharCase = ecUpperCase
+      Properties.GridMode = True
+      Properties.ImmediatePost = True
+      Properties.KeyFieldNames = 'idpecas'
+      Properties.ListColumns = <
+        item
+          FieldName = 'descricao'
+        end>
+      Properties.ListSource = frmPedidos.DSPecas
+      TabOrder = 1
+      OnExit = cxDBLookupComboBox1Exit
+      Width = 509
+    end
+    object cxButton1: TcxButton
+      Left = 440
+      Top = 534
+      Width = 113
+      Height = 49
+      Caption = '&Gravar'
+      OptionsImage.Glyph.Data = {
+        36100000424D3610000000000000360000002800000020000000200000000100
+        2000000000000010000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000303030E1212124E202020882B2B2BB8343434DE3A3A3AF63A3A3AF63434
+        34DE2B2B2BB8202020881212124E0303030E0000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000050505141919
+        196C2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2D2D2DC01919196C05050514000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000011111147292929AF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF292929AF111111470000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000017171760333333D73C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF333333D71717
+        1760000000000000000000000000000000000000000000000000000000000000
+        000000000000000000000000000017171760363636E53C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3636
+        36E5171717600000000000000000000000000000000000000000000000000000
+        0000000000000000000011111147333333D73C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF333333D71111114700000000000000000000000000000000000000000000
+        00000000000005050514292929AF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF292929AF05050514000000000000000000000000000000000000
+        0000000000001919196C3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1E1E1E7E000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1919196C000000000000000000000000000000000000
+        00000303030E2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E7E0000000000000000000000001E1E1E7E3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF2D2D2DC00303030E0000000000000000000000000000
+        00001212124E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E7E00000000000000000000000000000000000000001E1E1E7E3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1212124E0000000000000000000000000000
+        0000202020883C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E7E000000000000000000000000000000000000000000000000000000001E1E
+        1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF202020880000000000000000000000000000
+        00002B2B2BB83C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF0000
+        00000000000000000000000000001E1E1E810000000000000000000000000000
+        00001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2B2B2BB80000000000000000000000000000
+        0000343434DE3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF0000
+        000000000000000000001E1E1E813C3C3CFF1E1E1E8100000000000000000000
+        0000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF343434DE0000000000000000000000000000
+        00003A3A3AF63C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF0000
+        0000000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF1E1E1E81000000000000
+        000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3A3A3AF60000000000000000000000000000
+        00003A3A3AF63C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF0000
+        00001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E1E810000
+        00000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3A3A3AF60000000000000000000000000000
+        0000343434DE3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E81000000000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF343434DE0000000000000000000000000000
+        00002B2B2BB83C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E81000000000000000000000000000000003C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2B2B2BB80000000000000000000000000000
+        0000202020883C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E810000000000000000000000003C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF202020880000000000000000000000000000
+        00001212124E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1E1E1E8100000000000000003C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1212124E0000000000000000000000000000
+        00000303030E2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E1E81000000003C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF2D2D2DC00303030E0000000000000000000000000000
+        0000000000001919196C3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E1E813C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1919196C000000000000000000000000000000000000
+        00000000000005050514292929AF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF292929AF05050514000000000000000000000000000000000000
+        0000000000000000000011111147333333D73C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF333333D71111114700000000000000000000000000000000000000000000
+        000000000000000000000000000017171760363636E53C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3636
+        36E5171717600000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000017171760333333D73C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF333333D71717
+        1760000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000011111147292929AF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF292929AF111111470000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000050505141919
+        196C2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2D2D2DC01919196C05050514000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000303030E1212124E202020882B2B2BB8343434DE3A3A3AF63A3A3AF63434
+        34DE2B2B2BB8202020881212124E0303030E0000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000}
+      TabOrder = 27
+      OnClick = cxButton1Click
+    end
+    object cxButton2: TcxButton
+      Left = 559
+      Top = 534
+      Width = 113
+      Height = 49
+      Caption = '&Cancelar'
+      OptionsImage.Glyph.Data = {
+        36100000424D3610000000000000360000002800000020000000200000000100
+        2000000000000010000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000303030E1212124E202020882B2B2BB8343434DE3A3A3AF63A3A3AF63434
+        34DE2B2B2BB8202020881212124E0303030E0000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000050505141919
+        196C2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2D2D2DC01919196C05050514000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000011111147292929AF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF292929AF111111470000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000017171760333333D73C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF333333D71717
+        1760000000000000000000000000000000000000000000000000000000000000
+        000000000000000000000000000017171760363636E53C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3636
+        36E5171717600000000000000000000000000000000000000000000000000000
+        0000000000000000000011111147333333D73C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF333333D71111114700000000000000000000000000000000000000000000
+        00000000000005050514292929AF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF323232D33C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF323232D33C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF292929AF05050514000000000000000000000000000000000000
+        0000000000001919196C3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E81000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E81000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1919196C000000000000000000000000000000000000
+        00000303030E2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E810000000000000000000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E810000000000000000000000001E1E1E813C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF2D2D2DC00303030E0000000000000000000000000000
+        00001212124E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF323232D30000
+        0000000000000000000000000000000000001E1E1E813C3C3CFF3C3C3CFF1E1E
+        1E810000000000000000000000000000000000000000323232D33C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1212124E0000000000000000000000000000
+        0000202020883C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E7E00000000000000000000000000000000000000000F0F0F410F0F0F410000
+        0000000000000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF202020880000000000000000000000000000
+        00002B2B2BB83C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E7E0000000000000000000000000000000000000000000000000000
+        00000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2B2B2BB80000000000000000000000000000
+        0000343434DE3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E7E00000000000000000000000000000000000000000000
+        000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF343434DE0000000000000000000000000000
+        00003A3A3AF63C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF0F0F0F40000000000000000000000000000000000000
+        0000000000000F0F0F403C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3A3A3AF60000000000000000000000000000
+        00003A3A3AF63C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF0F0F0F40000000000000000000000000000000000000
+        0000000000000F0F0F403C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3A3A3AF60000000000000000000000000000
+        0000343434DE3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E7E00000000000000000000000000000000000000000000
+        000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF343434DE0000000000000000000000000000
+        00002B2B2BB83C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E7E0000000000000000000000000000000000000000000000000000
+        00000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2B2B2BB80000000000000000000000000000
+        0000202020883C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E7E00000000000000000000000000000000000000000F0F0F410F0F0F410000
+        0000000000000000000000000000000000001E1E1E7E3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF202020880000000000000000000000000000
+        00001212124E3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF323232D30000
+        0000000000000000000000000000000000001E1E1E813C3C3CFF3C3C3CFF1E1E
+        1E810000000000000000000000000000000000000000323232D33C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF1212124E0000000000000000000000000000
+        00000303030E2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF1E1E
+        1E810000000000000000000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E810000000000000000000000001E1E1E813C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF2D2D2DC00303030E0000000000000000000000000000
+        0000000000001919196C3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF1E1E1E81000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF1E1E1E81000000001E1E1E813C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF1919196C000000000000000000000000000000000000
+        00000000000005050514292929AF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF323232D33C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF323232D33C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF292929AF05050514000000000000000000000000000000000000
+        0000000000000000000011111147333333D73C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF333333D71111114700000000000000000000000000000000000000000000
+        000000000000000000000000000017171760363636E53C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3636
+        36E5171717600000000000000000000000000000000000000000000000000000
+        00000000000000000000000000000000000017171760333333D73C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF333333D71717
+        1760000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000011111147292929AF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF292929AF111111470000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000050505141919
+        196C2D2D2DC03C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C3CFF3C3C
+        3CFF3C3C3CFF3C3C3CFF3C3C3CFF2D2D2DC01919196C05050514000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        00000303030E1212124E202020882B2B2BB8343434DE3A3A3AF63A3A3AF63434
+        34DE2B2B2BB8202020881212124E0303030E0000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000000000000000
+        0000000000000000000000000000000000000000000000000000}
+      TabOrder = 28
+      OnClick = cxButton2Click
+    end
+    object cxDBTextEdit1: TcxDBTextEdit
+      Left = 969
+      Top = 8
+      DataBinding.DataField = 'idordemservico'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      ParentFont = False
+      Properties.Alignment.Horz = taCenter
+      Properties.CharCase = ecUpperCase
+      Style.BorderStyle = ebsUltraFlat
+      Style.Color = clWindow
+      Style.Font.Charset = DEFAULT_CHARSET
+      Style.Font.Color = clWindowText
+      Style.Font.Height = -27
+      Style.Font.Name = 'Tahoma'
+      Style.Font.Style = []
+      Style.Shadow = False
+      Style.TextColor = clBlack
+      Style.TextStyle = [fsBold]
+      Style.TransparentBorder = True
+      Style.IsFontAssigned = True
+      TabOrder = 3
+      Width = 131
+    end
+    object Panel8: TPanel
+      Left = 873
+      Top = 64
+      Width = 281
+      Height = 358
+      BevelInner = bvRaised
+      BevelKind = bkSoft
+      TabOrder = 29
+      object Label19: TLabel
+        Left = 27
+        Top = 47
+        Width = 97
+        Height = 18
+        Caption = 'Estoque Inicial:'
+        FocusControl = cxDBSpinEdit3
+      end
+      object Label20: TLabel
+        Left = 20
+        Top = 74
+        Width = 104
+        Height = 18
+        Caption = 'Qtde Produzida:'
+        FocusControl = cxDBSpinEdit4
+      end
+      object Label22: TLabel
+        Left = 9
+        Top = 282
+        Width = 115
+        Height = 18
+        Caption = 'Pedidos P/Cliente:'
+        FocusControl = cxDBSpinEdit5
+      end
+      object Label2: TLabel
+        Left = 18
+        Top = 254
+        Width = 106
+        Height = 18
+        Caption = 'Qtde a Produzir:'
+        FocusControl = cxDBSpinEdit6
+      end
+      object Label3: TLabel
+        Left = 14
+        Top = 102
+        Width = 110
+        Height = 18
+        Caption = 'Qtde a Entregar:'
+        FocusControl = cxDBSpinEdit7
+      end
+      object Label26: TLabel
+        Left = 24
+        Top = 129
+        Width = 100
+        Height = 18
+        Caption = 'Qtde Entregue:'
+        FocusControl = cxDBSpinEdit8
+      end
+      object Label27: TLabel
+        Left = 8
+        Top = 186
+        Width = 116
+        Height = 18
+        Caption = 'Qtde Descartada:'
+        FocusControl = cxDBSpinEdit9
+      end
+      object Label28: TLabel
+        Left = 35
+        Top = 157
+        Width = 89
+        Height = 18
+        Caption = 'Estoque Real:'
+        FocusControl = cxDBSpinEdit10
+      end
+      object Label29: TLabel
+        Left = 11
+        Top = 311
+        Width = 113
+        Height = 18
+        Caption = 'Estoque Previsto:'
+        FocusControl = cxDBSpinEdit11
+      end
+      object Label36: TLabel
+        Left = 230
+        Top = 46
+        Width = 30
+        Height = 18
+        Caption = '(+)'
+        Color = 8454016
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentColor = False
+        ParentFont = False
+      end
+      object Label37: TLabel
+        Left = 230
+        Top = 74
+        Width = 30
+        Height = 18
+        Caption = '(+)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label39: TLabel
+        Left = 230
+        Top = 103
+        Width = 30
+        Height = 18
+        Caption = '(-)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label40: TLabel
+        Left = 230
+        Top = 131
+        Width = 30
+        Height = 18
+        Caption = '(-)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label42: TLabel
+        Left = 230
+        Top = 157
+        Width = 30
+        Height = 18
+        Caption = '(=)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label43: TLabel
+        Left = 230
+        Top = 255
+        Width = 30
+        Height = 18
+        Caption = '(+)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label44: TLabel
+        Left = 230
+        Top = 283
+        Width = 30
+        Height = 18
+        Caption = '(-)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label45: TLabel
+        Left = 230
+        Top = 311
+        Width = 30
+        Height = 18
+        Caption = '(=)'
+        FocusControl = cxDBSpinEdit3
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -16
+        Font.Name = 'Courier New'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Panel9: TPanel
+        Left = 2
+        Top = 2
+        Width = 273
+        Height = 39
+        Align = alTop
+        Color = 2105376
+        ParentBackground = False
+        TabOrder = 0
+        object Label18: TLabel
+          AlignWithMargins = True
+          Left = 58
+          Top = 4
+          Width = 211
+          Height = 31
+          Align = alClient
+          Alignment = taCenter
+          Caption = 'Estoque'
+          Color = clWhite
+          Font.Charset = ANSI_CHARSET
+          Font.Color = clYellow
+          Font.Height = -24
+          Font.Name = 'Product Sans'
+          Font.Style = []
+          ParentColor = False
+          ParentFont = False
+          ExplicitWidth = 86
+          ExplicitHeight = 30
+        end
+        object Image1: TImage
+          AlignWithMargins = True
+          Left = 4
+          Top = 4
+          Width = 48
+          Height = 31
+          Align = alLeft
+          Picture.Data = {
+            0D546478536D617274496D61676589504E470D0A1A0A0000000D494844520000
+            00300000003008060000005702F9870000000467414D410000B18F0BFC610500
+            0000206348524D00007A26000080840000FA00000080E8000075300000EA6000
+            003A98000017709CBA513C000000097048597300000EC400000EC401952B0E1B
+            0000001974455874536F667477617265007777772E696E6B73636170652E6F72
+            679BEE3C1A000004AD494441546843ED994BA855551CC6AFE6233435CBB0919A
+            5083F4A63910A124C504AD8929392C28088D6A2042835ED83C498CA26CD2A0C7
+            3447421641D3A081953DCC5E1A44F4D0E2F650B9FDBEBDBEB35C67DD754E7B9F
+            63720E9C1F7CDCBDFFAFB5CEB96BAFBDD63A6323468CB8744C4E4E1E45FFC551
+            870F1674ECFAD0BF5A2C76DAE040A76E0F7DABC56D4E1B1CE8D4FDA16FB5B8CF
+            6983039D7A36F42DF2A85DF23D164C917D760D0E74EA8DD0B7C856BBE4BB2B98
+            22AFDBF5FF43631BD069F416DA88A6D955C1FD02F4243A83526E7488626E0AA6
+            886295B3C02115DC4F436A436DA9CD0D76F5060566A1CF51CA17E871741DBA1B
+            FD8072CEA3592EA33A33D13939327E443BD0D5E821740CA59C40B35DA63924EF
+            ADCA94F9C77F4B9C708908B6AF82AB48B75A7B5DA219242E46BF5525EAF3337A
+            096D749908B6CDE865F42B6A82FAD0FCBD41D2A12AFD222AA40E96F80B3D85E6
+            39BD23C4CC474F3BA784DAC8BFB8434EAF07096BD0852AF5220FA339281FAB27
+            D12AA7D6869CD5E86B1530AAA9DA6A436DA5A82F6B9CDA1D0235137CA0AC0415
+            9FE19056CC26F41A5A627305F7E3E800FA18FD61E9FA79B4D26115DC2F45AAA1
+            5A7176E37A06CA1F68F5A96D062C42D0D62ABC9DC3688E438AE09F8D5E44F97F
+            2E45B3D30B28CE5025F0EBBFA03673B638A43304AD43A5F1F9091A77581BD8D5
+            F9F71454937751F14360D77F506DE5A84FEB1CD61D02D7A26F9595318176392C
+            824D334F530E3A3D826D17521B39EACB5A87D5838445E888B20BEC7158EB1BCB
+            87CD77482FA879D636F4194AD1705AE132AAB3A7B24E457D58E4B06690381DED
+            437907EF718862F470A6A8F3D7D81DC1B6D0BE94FD76CBAF0F9CA236D5F67487
+            F40E454EA962C252BBE4CBC7EB0EBBA680EFDE10123966977CCB832972CAAEFE
+            A1583E2EE38CC4F5D9608A747C99E1D34B2CE5AC5DF25D154C9109BBFA47C542
+            CD48AF1F402BD794CBF6019A0CA16D764D01DFCE10124987D00DC114E97F0851
+            446FC4E7AA72ED747B8835DB2CB43B82ED5AF4BD0212D287787B3045FA7B8849
+            D46AF47D54229D4657224D89299A6DF4C06ACC4BFAE6F3CE2BE76697519D4E4B
+            F7E6D328097A1BE70D8A3FD16E8745B06979D094034EAFE05EEBAB4790DAC8A9
+            FF2223B0D352E253748BC3DAC0AE9D5B9D43AD16EFA0994E6F03FB2A745C4119
+            F59612049516736FA3B90E29825F1FE220CA87538A7C5AA9163BDF02FF5CA436
+            736A2DE64ACBE90F51DBC3C4FD7AF42A8A3392E07E05DA8FB41CFEDDD2B52683
+            38E605F75A4EABC67A9B2AB8D70A406DA6D45B4E0B024B1B9A07D195E801F491
+            0CE61BB4DAA9B521E756942E185553B5D586DA4A515FEA6D685A90906F29B5D5
+            FB295C4EE16FF40C6A3B2629418C6625C52AA784DAC8B7AECDB69482A45E36F5
+            DAB0BF8236B94C04DB1D48CBEE5F50137ADBD40B12BB1DAB9466AA16C75D2282
+            4DB358272EFDB18A2059334BBE8ED741970EB6B45FD882748296A30F7785CBA8
+            8E1ECAD207D6C196DEC09D0EB6BE44BD1F6C090AE868510FDB9BBECE8F1635A6
+            9F40F9D1E23287286659304514AB9CF90EA9E03E3D5AD4FAABBFA3C526D0587E
+            B87BA75DF2E9502BE5F21DEED6854EE5C7EB71EFCCF5EE608A0CE4F1FAD0FFC0
+            31F43F310DF78F7C828E0DEFCFAC23460C256363FF02EEF045EF41CCACB00000
+            000049454E44AE426082}
+          Stretch = True
+          Transparent = True
+          ExplicitLeft = 12
+          ExplicitTop = 8
+          ExplicitHeight = 40
+        end
+      end
+      object cxDBSpinEdit3: TcxDBSpinEdit
+        Left = 134
+        Top = 43
+        DataBinding.DataField = 'estoqueinicial'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 1
+        Width = 91
+      end
+      object cxDBSpinEdit4: TcxDBSpinEdit
+        Left = 134
+        Top = 71
+        DataBinding.DataField = 'qtdeproduzida'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 2
+        Width = 91
+      end
+      object cxDBSpinEdit5: TcxDBSpinEdit
+        Left = 134
+        Top = 279
+        DataBinding.DataField = 'qtdepedabertos'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 3
+        Width = 91
+      end
+      object cxDBSpinEdit6: TcxDBSpinEdit
+        Left = 134
+        Top = 251
+        DataBinding.DataField = 'qtdeaproduzir'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 4
+        Width = 91
+      end
+      object cxDBSpinEdit7: TcxDBSpinEdit
+        Left = 134
+        Top = 99
+        DataBinding.DataField = 'qtdeaentregar'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 5
+        Width = 91
+      end
+      object cxDBSpinEdit8: TcxDBSpinEdit
+        Left = 134
+        Top = 127
+        DataBinding.DataField = 'qtdeentregue'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 6
+        Width = 91
+      end
+      object cxDBSpinEdit9: TcxDBSpinEdit
+        Left = 134
+        Top = 183
+        DataBinding.DataField = 'qtdedescartada'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 7
+        Width = 91
+      end
+      object cxDBSpinEdit10: TcxDBSpinEdit
+        Left = 134
+        Top = 155
+        DataBinding.DataField = 'estoqueatual'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 8
+        Width = 91
+      end
+      object cxDBSpinEdit11: TcxDBSpinEdit
+        Left = 134
+        Top = 307
+        DataBinding.DataField = 'estoqueprevisto'
+        DataBinding.DataSource = frmPedidos.DSPecas
+        Properties.ReadOnly = True
+        Properties.SpinButtons.Visible = False
+        TabOrder = 9
+        Width = 91
+      end
+    end
+    object cxDBTextEdit2: TcxDBTextEdit
+      Left = 161
+      Top = 80
+      DataBinding.DataField = 'qtdepedido'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 4
+      OnExit = cxDBTextEdit2Exit
+      Width = 80
+    end
+    object cxDBTextEdit4: TcxDBTextEdit
+      Left = 160
+      Top = 175
+      DataBinding.DataField = 'saldo'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 8
+      Width = 81
+    end
+    object cxDBTextEdit6: TcxDBTextEdit
+      Left = 434
+      Top = 270
+      DataBinding.DataField = 'qtdeminima'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 10
+      Width = 87
+    end
+    object cxDBTextEdit8: TcxDBTextEdit
+      Left = 160
+      Top = 270
+      DataBinding.DataField = 'qtdeaproduzir'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 12
+      Width = 81
+    end
+    object cxDBTextEdit9: TcxDBTextEdit
+      Left = 434
+      Top = 80
+      DataBinding.DataField = 'qtdemovimento'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 15
+      Width = 87
+    end
+    object cxDBTextEdit10: TcxDBTextEdit
+      Left = 434
+      Top = 112
+      DataBinding.DataField = 'qtdeproduzida'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 16
+      Width = 87
+    end
+    object cxDBTextEdit11: TcxDBTextEdit
+      Left = 434
+      Top = 144
+      DataBinding.DataField = 'qtdedescartada'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 17
+      Width = 87
+    end
+    object cxDBTextEdit12: TcxDBTextEdit
+      Left = 434
+      Top = 175
+      DataBinding.DataField = 'qtdeentregue'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 18
+      Width = 87
+    end
+    object cxDBTextEdit13: TcxDBTextEdit
+      Left = 434
+      Top = 206
+      DataBinding.DataField = 'qtdeaentregar'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 19
+      Width = 87
+    end
+    object cxDBTextEdit14: TcxDBTextEdit
+      Left = 434
+      Top = 238
+      DataBinding.DataField = 'saldoentrega'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 20
+      Width = 87
+    end
+    object cxDBDateEdit1: TcxDBDateEdit
+      Left = 542
+      Top = 80
+      DataBinding.DataField = 'dataprevista'
+      DataBinding.DataSource = frmPedidos.DSItens
+      TabOrder = 5
+      Width = 121
+    end
+    object cxDBDateEdit2: TcxDBDateEdit
+      Left = 739
+      Top = 80
+      DataBinding.DataField = 'dataentregue'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      TabOrder = 21
+      Width = 121
+    end
+    object cxDBRadioGroup1: TcxDBRadioGroup
+      Left = 542
+      Top = 112
+      TabStop = False
+      Caption = 'Status'
+      DataBinding.DataField = 'status'
+      DataBinding.DataSource = frmPedidos.DSItens
+      ParentBackground = False
+      ParentColor = False
+      Properties.DefaultCaption = 'Status'
+      Properties.DefaultValue = 'A'
+      Properties.ImmediatePost = True
+      Properties.Items = <
+        item
+          Caption = 'Aberto'
+          Value = 'A'
+        end
+        item
+          Caption = 'Movimento'
+          Value = 'M'
+        end
+        item
+          Caption = 'Qualidade'
+          Value = 'Q'
+        end
+        item
+          Caption = 'Entregue Parcial'
+          Value = 'P'
+        end
+        item
+          Caption = 'Fechado e Entregue'
+          Value = 'E'
+        end
+        item
+          Caption = 'Fechado em Estoque'
+          Value = 'X'
+        end
+        item
+          Caption = 'Fechado pelo Usu'#225'rio'
+          Value = 'Z'
+        end>
+      Properties.ReadOnly = True
+      Style.Color = 15329769
+      TabOrder = 22
+      Height = 188
+      Width = 214
+    end
+    object cxDBMemo1: TcxDBMemo
+      Left = 53
+      Top = 435
+      DataBinding.DataField = 'obs'
+      DataBinding.DataSource = frmPedidos.DSItens
+      TabOrder = 26
+      Height = 89
+      Width = 1101
+    end
+    object cxDBSpinEdit1: TcxDBSpinEdit
+      Left = 160
+      Top = 144
+      DataBinding.DataField = 'qtdeaentregar'
+      DataBinding.DataSource = frmPedidos.DSItens
+      TabOrder = 7
+      OnExit = cxDBSpinEdit1Exit
+      OnKeyPress = cxDBSpinEdit1KeyPress
+      Width = 81
+    end
+    object cxDBSpinEdit2: TcxDBSpinEdit
+      Left = 160
+      Top = 238
+      DataBinding.DataField = 'qtdeestoque'
+      DataBinding.DataSource = frmPedidos.DSItens
+      TabOrder = 11
+      OnExit = cxDBSpinEdit2Exit
+      Width = 81
+    end
+    object cxDBTextEdit3: TcxDBTextEdit
+      Left = 160
+      Top = 206
+      DataBinding.DataField = 'qtdeproducao'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Enabled = False
+      Properties.Alignment.Horz = taRightJustify
+      Properties.CharCase = ecUpperCase
+      TabOrder = 9
+      Width = 81
+    end
+    object cxDBButtonEdit1: TcxDBButtonEdit
+      Left = 64
+      Top = 310
+      DataBinding.DataField = 'pdfcqmp'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.Buttons = <
+        item
+          Default = True
+          Kind = bkEllipsis
+        end>
+      Properties.OnButtonClick = cxDBButtonEdit1PropertiesButtonClick
+      TabOrder = 13
+      Width = 654
+    end
+    object VerCQMP: TPanel
+      Left = 724
+      Top = 306
+      Width = 133
+      Height = 30
+      Cursor = crHandPoint
+      Color = 2105376
+      ParentBackground = False
+      TabOrder = 30
+      OnClick = VerCQMPClick
+      object Label38: TLabel
+        Left = 58
+        Top = 5
+        Width = 66
+        Height = 20
+        Cursor = crHandPoint
+        Caption = 'Visualizar'
+        Color = clWhite
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clYellow
+        Font.Height = -16
+        Font.Name = 'Product Sans'
+        Font.Style = []
+        ParentColor = False
+        ParentFont = False
+        OnClick = VerCQMPClick
+      end
+      object Image2: TImage
+        AlignWithMargins = True
+        Left = 4
+        Top = 4
+        Width = 48
+        Height = 22
+        Cursor = crHandPoint
+        Align = alLeft
+        Picture.Data = {
+          0D546478536D617274496D61676589504E470D0A1A0A0000000D494844520000
+          00300000003008060000005702F9870000000467414D410000B18F0BFC610500
+          0000206348524D00007A26000080840000FA00000080E8000075300000EA6000
+          003A98000017709CBA513C000000097048597300000EC400000EC401952B0E1B
+          0000001974455874536F667477617265007777772E696E6B73636170652E6F72
+          679BEE3C1A000004AD494441546843ED994BA855551CC6AFE6233435CBB0919A
+          5083F4A63910A124C504AD8929392C28088D6A2042835ED83C498CA26CD2A0C7
+          3447421641D3A081953DCC5E1A44F4D0E2F650B9FDBEBDBEB35C67DD754E7B9F
+          63720E9C1F7CDCBDFFAFB5CEB96BAFBDD63A6323468CB8744C4E4E1E45FFC551
+          870F1674ECFAD0BF5A2C76DAE040A76E0F7DABC56D4E1B1CE8D4FDA16FB5B8CF
+          6983039D7A36F42DF2A85DF23D164C917D760D0E74EA8DD0B7C856BBE4BB2B98
+          22AFDBF5FF43631BD069F416DA88A6D955C1FD02F4243A83526E7488626E0AA6
+          886295B3C02115DC4F436A436DA9CD0D76F5060566A1CF51CA17E871741DBA1B
+          FD8072CEA3592EA33A33D13939327E443BD0D5E821740CA59C40B35DA63924EF
+          ADCA94F9C77F4B9C708908B6AF82AB48B75A7B5DA219242E46BF5525EAF3337A
+          096D749908B6CDE865F42B6A82FAD0FCBD41D2A12AFD222AA40E96F80B3D85E6
+          39BD23C4CC474F3BA784DAC8BFB8434EAF07096BD0852AF5220FA339281FAB27
+          D12AA7D6869CD5E86B1530AAA9DA6A436DA5A82F6B9CDA1D0235137CA0AC0415
+          9FE19056CC26F41A5A627305F7E3E800FA18FD61E9FA79B4D26115DC2F45AAA1
+          5A7176E37A06CA1F68F5A96D062C42D0D62ABC9DC3688E438AE09F8D5E44F97F
+          2E45B3D30B28CE5025F0EBBFA03673B638A43304AD43A5F1F9091A77581BD8D5
+          F9F71454937751F14360D77F506DE5A84FEB1CD61D02D7A26F9595318176392C
+          824D334F530E3A3D826D17521B39EACB5A87D5838445E888B20BEC7158EB1BCB
+          87CD77482FA879D636F4194AD1705AE132AAB3A7B24E457D58E4B06690381DED
+          437907EF718862F470A6A8F3D7D81DC1B6D0BE94FD76CBAF0F9CA236D5F67487
+          F40E454EA962C252BBE4CBC7EB0EBBA680EFDE10123966977CCB832972CAAEFE
+          A1583E2EE38CC4F5D9608A747C99E1D34B2CE5AC5DF25D154C9109BBFA47C542
+          CD48AF1F402BD794CBF6019A0CA16D764D01DFCE10124987D00DC114E97F0851
+          446FC4E7AA72ED747B8835DB2CB43B82ED5AF4BD0212D287787B3045FA7B8849
+          D46AF47D54229D4657224D89299A6DF4C06ACC4BFAE6F3CE2BE76697519D4E4B
+          F7E6D328097A1BE70D8A3FD16E8745B06979D094034EAFE05EEBAB4790DAC8A9
+          FF2223B0D352E253748BC3DAC0AE9D5B9D43AD16EFA0994E6F03FB2A745C4119
+          F59612049516736FA3B90E29825F1FE220CA87538A7C5AA9163BDF02FF5CA436
+          736A2DE64ACBE90F51DBC3C4FD7AF42A8A3392E07E05DA8FB41CFEDDD2B52683
+          38E605F75A4EABC67A9B2AB8D70A406DA6D45B4E0B024B1B9A07D195E801F491
+          0CE61BB4DAA9B521E756942E185553B5D586DA4A515FEA6D685A90906F29B5D5
+          FB295C4EE16FF40C6A3B2629418C6625C52AA784DAC8B7AECDB69482A45E36F5
+          DAB0BF8236B94C04DB1D48CBEE5F50137ADBD40B12BB1DAB9466AA16C75D2282
+          4DB358272EFDB18A2059334BBE8ED741970EB6B45FD882748296A30F7785CBA8
+          8E1ECAD207D6C196DEC09D0EB6BE44BD1F6C090AE868510FDB9BBECE8F1635A6
+          9F40F9D1E23287286659304514AB9CF90EA9E03E3D5AD4FAABBFA3C526D0587E
+          B87BA75DF2E9502BE5F21DEED6854EE5C7EB71EFCCF5EE608A0CE4F1FAD0FFC0
+          31F43F310DF78F7C828E0DEFCFAC23460C256363FF02EEF045EF41CCACB00000
+          000049454E44AE426082}
+        Stretch = True
+        Transparent = True
+        OnClick = VerCQMPClick
+        ExplicitHeight = 29
+      end
+    end
+    object cxDBButtonEdit2: TcxDBButtonEdit
+      Left = 64
+      Top = 344
+      DataBinding.DataField = 'pdfcqtt'
+      DataBinding.DataSource = frmPedidos.DSItens
+      Properties.Buttons = <
+        item
+          Default = True
+          Kind = bkEllipsis
+        end>
+      Properties.OnButtonClick = cxDBButtonEdit2PropertiesButtonClick
+      TabOrder = 14
+      Width = 654
+    end
+    object VerCQTT: TPanel
+      Left = 724
+      Top = 340
+      Width = 133
+      Height = 30
+      Cursor = crHandPoint
+      Color = 2105376
+      ParentBackground = False
+      TabOrder = 31
+      OnClick = VerCQTTClick
+      object Label52: TLabel
+        Left = 58
+        Top = 5
+        Width = 66
+        Height = 20
+        Cursor = crHandPoint
+        Caption = 'Visualizar'
+        Color = clWhite
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clYellow
+        Font.Height = -16
+        Font.Name = 'Product Sans'
+        Font.Style = []
+        ParentColor = False
+        ParentFont = False
+        OnClick = VerCQTTClick
+      end
+      object Image3: TImage
+        AlignWithMargins = True
+        Left = 4
+        Top = 4
+        Width = 48
+        Height = 22
+        Cursor = crHandPoint
+        Align = alLeft
+        Picture.Data = {
+          0D546478536D617274496D61676589504E470D0A1A0A0000000D494844520000
+          00300000003008060000005702F9870000000467414D410000B18F0BFC610500
+          0000206348524D00007A26000080840000FA00000080E8000075300000EA6000
+          003A98000017709CBA513C000000097048597300000EC400000EC401952B0E1B
+          0000001974455874536F667477617265007777772E696E6B73636170652E6F72
+          679BEE3C1A000004AD494441546843ED994BA855551CC6AFE6233435CBB0919A
+          5083F4A63910A124C504AD8929392C28088D6A2042835ED83C498CA26CD2A0C7
+          3447421641D3A081953DCC5E1A44F4D0E2F650B9FDBEBDBEB35C67DD754E7B9F
+          63720E9C1F7CDCBDFFAFB5CEB96BAFBDD63A6323468CB8744C4E4E1E45FFC551
+          870F1674ECFAD0BF5A2C76DAE040A76E0F7DABC56D4E1B1CE8D4FDA16FB5B8CF
+          6983039D7A36F42DF2A85DF23D164C917D760D0E74EA8DD0B7C856BBE4BB2B98
+          22AFDBF5FF43631BD069F416DA88A6D955C1FD02F4243A83526E7488626E0AA6
+          886295B3C02115DC4F436A436DA9CD0D76F5060566A1CF51CA17E871741DBA1B
+          FD8072CEA3592EA33A33D13939327E443BD0D5E821740CA59C40B35DA63924EF
+          ADCA94F9C77F4B9C708908B6AF82AB48B75A7B5DA219242E46BF5525EAF3337A
+          096D749908B6CDE865F42B6A82FAD0FCBD41D2A12AFD222AA40E96F80B3D85E6
+          39BD23C4CC474F3BA784DAC8BFB8434EAF07096BD0852AF5220FA339281FAB27
+          D12AA7D6869CD5E86B1530AAA9DA6A436DA5A82F6B9CDA1D0235137CA0AC0415
+          9FE19056CC26F41A5A627305F7E3E800FA18FD61E9FA79B4D26115DC2F45AAA1
+          5A7176E37A06CA1F68F5A96D062C42D0D62ABC9DC3688E438AE09F8D5E44F97F
+          2E45B3D30B28CE5025F0EBBFA03673B638A43304AD43A5F1F9091A77581BD8D5
+          F9F71454937751F14360D77F506DE5A84FEB1CD61D02D7A26F9595318176392C
+          824D334F530E3A3D826D17521B39EACB5A87D5838445E888B20BEC7158EB1BCB
+          87CD77482FA879D636F4194AD1705AE132AAB3A7B24E457D58E4B06690381DED
+          437907EF718862F470A6A8F3D7D81DC1B6D0BE94FD76CBAF0F9CA236D5F67487
+          F40E454EA962C252BBE4CBC7EB0EBBA680EFDE10123966977CCB832972CAAEFE
+          A1583E2EE38CC4F5D9608A747C99E1D34B2CE5AC5DF25D154C9109BBFA47C542
+          CD48AF1F402BD794CBF6019A0CA16D764D01DFCE10124987D00DC114E97F0851
+          446FC4E7AA72ED747B8835DB2CB43B82ED5AF4BD0212D287787B3045FA7B8849
+          D46AF47D54229D4657224D89299A6DF4C06ACC4BFAE6F3CE2BE76697519D4E4B
+          F7E6D328097A1BE70D8A3FD16E8745B06979D094034EAFE05EEBAB4790DAC8A9
+          FF2223B0D352E253748BC3DAC0AE9D5B9D43AD16EFA0994E6F03FB2A745C4119
+          F59612049516736FA3B90E29825F1FE220CA87538A7C5AA9163BDF02FF5CA436
+          736A2DE64ACBE90F51DBC3C4FD7AF42A8A3392E07E05DA8FB41CFEDDD2B52683
+          38E605F75A4EABC67A9B2AB8D70A406DA6D45B4E0B024B1B9A07D195E801F491
+          0CE61BB4DAA9B521E756942E185553B5D586DA4A515FEA6D685A90906F29B5D5
+          FB295C4EE16FF40C6A3B2629418C6625C52AA784DAC8B7AECDB69482A45E36F5
+          DAB0BF8236B94C04DB1D48CBEE5F50137ADBD40B12BB1DAB9466AA16C75D2282
+          4DB358272EFDB18A2059334BBE8ED741970EB6B45FD882748296A30F7785CBA8
+          8E1ECAD207D6C196DEC09D0EB6BE44BD1F6C090AE868510FDB9BBECE8F1635A6
+          9F40F9D1E23287286659304514AB9CF90EA9E03E3D5AD4FAABBFA3C526D0587E
+          B87BA75DF2E9502BE5F21DEED6854EE5C7EB71EFCCF5EE608A0CE4F1FAD0FFC0
+          31F43F310DF78F7C828E0DEFCFAC23460C256363FF02EEF045EF41CCACB00000
+          000049454E44AE426082}
+        Stretch = True
+        Transparent = True
+        OnClick = VerCQTTClick
+        ExplicitHeight = 29
+      end
+    end
+  end
+  object OpenPictureDialog1: TOpenPictureDialog
+    DefaultExt = '*.pdf'
+    Filter = '(*.pdf)|*.pdf|(*.jpg)|*.jpg|(*.bmp)|*.bmp'
+    InitialDir = 'C:\Lutha'
+    Left = 790
+    Top = 156
+  end
+  object OpenPictureDialog2: TOpenPictureDialog
+    DefaultExt = '*.pdf'
+    Filter = '(*.pdf)|*.pdf|(*.jpg)|*.jpg|(*.bmp)|*.bmp'
+    InitialDir = 'C:\Lutha'
+    Left = 790
+    Top = 212
+  end
+end
